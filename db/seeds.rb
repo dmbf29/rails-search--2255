@@ -1,6 +1,6 @@
 require "open-uri"
 
-url = "https://gist.githubusercontent.com/ssaunier/be9a933b64116e2422176aab7528473e/raw/d1e1b06e25616771fddf44bf066765f518b0655d/imdb.yml"
+url = "https://gist.githubusercontent.com/dmbf29/f9aa96fa343be3947701099e76234e6b/raw/0f534b02568a0a023e70d57e7b3d22c7933ca802/imdb.yml"
 sample = YAML.load(URI.parse(url).read)
 
 puts "Creating directors..."
